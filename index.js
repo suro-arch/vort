@@ -2,7 +2,7 @@ import TelegramBot from 'node-telegram-bot-api';
 import http from 'http';
 
 // Токен бота
-const token = '8053676675:AAFaHYDYRjjZUmfXFQq1jyhPZ42yIMWKc3U';
+const token = '8053676675:AAG-BA2tHYYvC2FD9WRT1wXUpsLT5QrPqII';
 
 // Инициализация
 const bot = new TelegramBot(token, { polling: true });
